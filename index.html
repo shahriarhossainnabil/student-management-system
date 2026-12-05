@@ -9,9 +9,27 @@
 <body>
 
     <h1>Student Management System</h1>
-
     <p>Welcome to our Student Management System.</p>
 
+    <h2>Add New Student</h2>
+
+    <form id="studentForm">
+        <input type="text" id="studentName" placeholder="Enter Student Name" required>
+
+        <input type="text" id="studentId" placeholder="Enter Student ID" required>
+
+        <input type="text" id="department" placeholder="Enter Department" required>
+
+        <button type="submit">Add Student</button>
+    </form>
+
+   <h2>Search Student</h2>
+<input type="text" id="searchInput" placeholder="Search by name or ID">
+
+<h2>Student List</h2>
+<div id="studentList"></div>
+
     <script src="app.js"></script>
+
 </body>
 </html>
